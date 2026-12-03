@@ -1,0 +1,40 @@
+{
+  "ds_024-2016-em.pdf": [
+    {
+      "sigla": "DS 024-2016-EM",
+      "nombre": "Reglamento de Seguridad y Salud Ocupacional en Minería (2016)",
+      "inicio": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "ds_023-2017-em.pdf": [
+    {
+      "sigla": "DS 023-2017-EM",
+      "nombre": "Modificatoria del Reglamento de SSO en Minería (2017)",
+      "inicio": "DECRETO SUPREMO\\s*N.\\s*023-2017-EM",
+      "fin": "Dado en la Casa de Gobierno",
+      "modifica": "DS 024-2016-EM"
+    }
+  ],
+  "ds_034-2023-em.pdf": [
+    {
+      "sigla": "DS 034-2023-EM",
+      "nombre": "Modificatoria del Reglamento de SSO en Minería (2023)",
+      "inicio": "Decreto Supremo\\s*N.\\s*034-2023",
+      "fin": "Dado en la Casa de Gobierno",
+      "modifica": "DS 024-2016-EM"
+    }
+  ],
+  "ley_29783.pdf": [
+    {
+      "sigla": "Ley 29783",
+      "nombre": "Ley de Seguridad y Salud en el Trabajo",
+      "inicio": "POR CUANTO",
+      "fin": "REGLAMENTO DE LA LEY N. 29783\\s*\\n?LEY DE SEGURIDAD"
+    },
+    {
+      "sigla": "DS 005-2012-TR",
+      "nombre": "Reglamento de la Ley 29783 de Seguridad y Salud en el Trabajo",
+      "inicio": "REGLAMENTO DE LA LEY N. (29783|29873)\\s*\\n?LEY DE SEGURIDAD Y SALUD\\s*\\n?EN EL TRABAJO\\s*\\n?T.TULO I"
+    }
+  ]
+}

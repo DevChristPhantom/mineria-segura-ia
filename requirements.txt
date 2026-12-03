@@ -1,0 +1,14 @@
+# PyTorch para CPU (si tienes GPU NVIDIA, instala la versión CUDA desde pytorch.org)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics>=8.3
+lap
+opencv-python-headless
+streamlit>=1.40
+plotly
+pandas
+sentence-transformers
+rank-bm25
+pypdf
+anthropic

@@ -1,0 +1,16 @@
+[theme]
+# Tipografía del sistema de Apple; en Windows cae a Segoe UI.
+font = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', 'Helvetica Neue', sans-serif"
+headingFont = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', sans-serif"
+primaryColor = "#007AFF"
+baseRadius = "0.75rem"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Solo accesible desde esta PC (por defecto Streamlit escucha en todas las interfaces de red)
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

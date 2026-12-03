@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# Archivos pesados o descargables con scripts/descargar.py
+models/**/*.pt
+data/normas/*.pdf
+data/indice/
+# Datos generados en ejecución
+data/eventos.db
+data/capturas/
+# Imágenes de ejemplo de terceros (no se redistribuyen)
+data/samples/*.jpg
