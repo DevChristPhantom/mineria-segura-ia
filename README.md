@@ -8,6 +8,8 @@ Plataforma de **visión artificial** y **asistente normativo con IA** para la se
 
 > Proyecto académico y de portafolio. Las detecciones son alertas para que una persona las revise. No reemplazan la supervisión ni el texto oficial de las normas.
 
+![Detección de EPP: cada trabajador con su estado y el EPP que le falta](docs/img/deteccion_epp.jpg)
+
 ## Módulos
 
 | Módulo | Qué hace |
@@ -17,6 +19,12 @@ Plataforma de **visión artificial** y **asistente normativo con IA** para la se
 | 📊 **Dashboard** | KPIs de incidentes por tipo, turno, hora y zona. Permite revisar cada incidente (marcarlo como revisado o falso positivo) y exportar a CSV. Los datos se guardan en SQLite. |
 
 **La integración entre módulos** es lo que diferencia el proyecto: cuando se detecta una falta de EPP, la app muestra los artículos de la norma relacionados. Con un clic, el asistente explica qué obligaciones hay y qué debe hacer el supervisor.
+
+## Capturas
+
+| Asistente normativo (modo offline, con citas) | Dashboard de incidentes |
+|---|---|
+| ![Asistente normativo respondiendo con artículos del DS 024-2016-EM](docs/img/asistente.jpg) | ![Dashboard con KPIs y gráficos de incidentes](docs/img/dashboard.jpg) |
 
 ## Arquitectura
 
